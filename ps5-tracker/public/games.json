@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T23:59:14Z",
+  "lastUpdated": "2026-12-11T13:36:11Z",
   "updatedBy": "Binds PS5 Tracker Auto-Updater v4",
   "games": [
     {
@@ -386,13 +386,13 @@
       "title": "Judas",
       "genre": "shooter",
       "releaseDate": "TBA 2026",
-      "releaseStatus": "tba",
+      "releaseStatus": "released",
       "delayInfo": null,
-      "preOrderAvailable": false,
-      "preOrderDate": null,
+      "preOrderAvailable": true,
+      "preOrderDate": "Now available",
       "preOrderPrice": null,
       "preOrderBonus": null,
-      "preOrderLinks": null,
+      "preOrderLinks": "PlayStation Store",
       "platforms": "PS5, Xbox Series, PC",
       "developer": "Ghost Story Games",
       "publisher": "2K Games",
@@ -401,8 +401,8 @@
       "physicalEdition": true,
       "digitalEdition": true,
       "ps5Exclusive": false,
-      "hasBeta": false,
-      "betaDate": null,
+      "hasBeta": true,
+      "betaDate": "Beta announced Dec 2026",
       "tags": [
         "ken levine",
         "bioshock",
